@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Traffic Light</title>
+</head>
+<body>
+
+<script>
+let light = prompt("Enter traffic light color (red, yellow, green):");
+
+light = light.toLowerCase();
+
+switch (light) {
+  case "red":
+    alert("Stop");
+    break;
+
+  case "yellow":
+    alert("Get Ready");
+    break;
+
+  case "green":
+    alert("Go");
+    break;
+
+  default:
+    alert("Invalid");
+}
+</script>
+
+</body>
+</html>
